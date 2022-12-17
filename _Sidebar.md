@@ -1,7 +1,4 @@
-Welcome to the Blocking Starter Pack wiki!
-
-## Check the wiki pages!
-- [Release log](https://github.com/xavier150/MMVS/wiki/Release-log)
+- [Release log](https://github.com/xavier150/BlockingStarterPack/wiki/Release-log)
   - [v2.4 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLog/v2.4.md)
   - [v2.3 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLog/v2.3.md)
   - [v2.2 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLog/v2.2.md)
