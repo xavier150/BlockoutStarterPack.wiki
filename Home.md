@@ -10,3 +10,14 @@ Welcome to the Blocking Starter Pack wiki!
   - [v2.1 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLog/v2.1.md)
   - [v2.0 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLog/v2.0.md)
   - [v1.0 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLog/v1.0.md)
+
+
+
+Basics: 14
+* Decal Actors: 19
+* Automatic Doors: 5
+* Static Doors: 2
+* Buttons: 2
+* Light Actors: 10
+* Procedural Actors: 6
+* Others: 6
