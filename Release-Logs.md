@@ -1,9 +1,9 @@
-  - [v3.2 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v3.2.md) 5.0 - 5.4
-  - [v3.1 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v3.1.md) 5.0 - 5.4
-  - [v3.0 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v3.0.md) 5.0 - 5.4
-  - [v2.4 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v2.4.md) 4.19 - 4.27, 5.0 - 5.3
-  - [v2.3 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v2.3.md) 4.19 - 4.27, 5.0 - 5.3
-  - [v2.2 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v2.2.md) 4.19 - 4.27, 5.0 - 5.3
-  - [v2.1 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v2.1.md) 4.19 - 4.27, 5.0 - 5.3
-  - [v2.0 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v2.0.md) 4.19 - 4.27, 5.0 - 5.3
-  - [v1.0 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v1.0.md) 4.19 - 4.27, 5.0 - 5.3
+  - [v3.2.0 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v3.2.0.md) 5.0 - 5.4
+  - [v3.1.0 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v3.1.0.md) 5.0 - 5.4
+  - [v3.0.0 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v3.0.0.md) 5.0 - 5.4
+  - [v2.4.0 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v2.4.0.md) 4.19 - 4.27, 5.0 - 5.3
+  - [v2.3.0 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v2.3.0.md) 4.19 - 4.27, 5.0 - 5.3
+  - [v2.2.0 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v2.2.0.md) 4.19 - 4.27, 5.0 - 5.3
+  - [v2.1.0 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v2.1.0.md) 4.19 - 4.27, 5.0 - 5.3
+  - [v2.0.0 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v2.0.0.md) 4.19 - 4.27, 5.0 - 5.3
+  - [v1.0.0 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v1.0.0.md) 4.19 - 4.27, 5.0 - 5.3
