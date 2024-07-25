@@ -1,9 +1,11 @@
-  - [v3.2.0 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v3.2.0.md) 5.0 - 5.4
-  - [v3.1.0 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v3.1.0.md) 5.0 - 5.4
-  - [v3.0.0 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v3.0.0.md) 5.0 - 5.4
-  - [v2.4.0 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v2.4.0.md) 4.19 - 4.27, 5.0 - 5.3
-  - [v2.3.0 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v2.3.0.md) 4.19 - 4.27, 5.0 - 5.3
-  - [v2.2.0 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v2.2.0.md) 4.19 - 4.27, 5.0 - 5.3
-  - [v2.1.0 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v2.1.0.md) 4.19 - 4.27, 5.0 - 5.3
-  - [v2.0.0 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v2.0.0.md) 4.19 - 4.27, 5.0 - 5.3
-  - [v1.0.0 - Alpha](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/v1.0.0.md) 4.19 - 4.27, 5.0 - 5.3
+| Version | Compatibility |
+|------|---------------|
+| [Version 3.2.0](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/Version_3.2.0.md) | 5.0 - 5.4 |
+| [Version 3.1.0](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/Version_3.1.0.md) | 5.0 - 5.4 |
+| [Version 3.0.0](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/Version_3.0.0.md) | 5.0 - 5.4 |
+| [Version 2.4.0](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/Version_2.4.0.md) | 4.19 - 5.3 |
+| [Version 2.3.0](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/Version_2.3.0.md) | 4.19 - 5.3 |
+| [Version 2.2.0](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/Version_2.2.0.md) | 4.19 - 5.3 |
+| [Version 2.1.0](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/Version_2.1.0.md) | 4.19 - 5.3 |
+| [Version 2.0.0](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/Version_2.0.0.md) | 4.19 - 5.3 |
+| [Version 1.0.0](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/Version_1.0.0.md) | 4.19 - 5.3 |
