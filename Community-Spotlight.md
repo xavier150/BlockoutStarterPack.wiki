@@ -6,4 +6,3 @@ It means a lot to see how you experience my Blockout pack, and I’d be thrilled
 
 ***
 
-Devblog and video repost by Mario_Anthony -> [Bleuraven reuploads! ^w^](https://www.youtube.com/@Bleuravenfanmadeacc1)
